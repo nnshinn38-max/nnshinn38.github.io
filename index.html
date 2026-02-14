@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<head>
+<title>my baby</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="Kalapastangan.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="fireworks"></canvas>
+
+<section class="hero">
+    <h1>Happy Valentine's Day Baby</h1>
+    <p>play mo muna before mo scroll ha.</p>
+    <button id="musicBtn"> Play Music</button>
+</section>
+
+<section class="letter">
+    
+    <div id="typedText"></div>
+
+    <div class="question">
+        you like me ba? HAHAHAHAHAHA. 
+    </div>
+
+    <button class="yesBtn" onclick="celebrate()">Yes </button>
+    <button class="noBtn" onmouseover="moveButton()">No </button>
+
+    <div id="likeMessage">
+        <div id="likeTypedText"></div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
